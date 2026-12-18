@@ -14,10 +14,17 @@ Interfaz web adaptable a móvil para atención de conversaciones de WhatsApp Bus
 - **Frontend:** React, TypeScript, Vite
 - **Backend puente:** PHP (sesiones + integración directa con API REST del CRM)
 
+### Vista de escritorio
+![Vista de escritorio del panel CRM](docs/panel-escritorio.jpg)
+
+### Vista móvil
+<img src="docs/panel-movil.jpg" alt="Vista móvil del panel CRM" width="320" />
+
 ## Ejecución local
 ```bash
 npm install
 cp .env.example .env.local
 # Configura VITE_CRM_API_TOKEN y VITE_CRM_TARGET en .env.local
 npm run dev
+
 ```

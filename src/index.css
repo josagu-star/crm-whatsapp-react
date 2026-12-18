@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100dvh;
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+}
+
+input {
+  font-size: 16px !important;
+  min-width: 0;
+}
+
+.crm-tabs-movil {
+  display: none;
+}
+
+.crm-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr 320px;
+  height: 100dvh;
+  width: 100%;
+}
+
+.crm-col {
+  min-height: 0;
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .crm-tabs-movil {
+    display: flex;
+    gap: 6px;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    background: #fff;
+  }
+
+  .crm-tabs-movil button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #f3f4f6;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  .crm-tabs-movil button.activa {
+    background: #2563eb;
+    color: #fff;
+    border-color: #2563eb;
+  }
+
+  .crm-layout {
+    grid-template-columns: 1fr;
+    height: calc(100dvh - 51px);
+  }
+
+  .crm-col--oculta {
+    display: none !important;
+  }
+}
